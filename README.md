@@ -20,31 +20,9 @@ Passionate about creating scalable applications, AI-powered solutions, and beaut
 
 ---
 
-# 🚀 Tech Stack
+### 🚀 Tech Stack
 
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,java,python,javascript,dart,php"/>
-</p>
-
-### Frameworks
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,flutter,flask"/>
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,sqlite"/>
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,git,github,postman,vscode,ubuntu"/>
-</p>
+<p align="center"> <img src="https://skillicons.dev/icons?i=cpp,java,python,javascript,dart,php" /> <img src="https://skillicons.dev/icons?i=react,nodejs,flutter,flask" /> <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,sqlite" /> <img src="https://skillicons.dev/icons?i=docker,git,github,postman,vscode,ubuntu" /> </p>
 
 ---
 
